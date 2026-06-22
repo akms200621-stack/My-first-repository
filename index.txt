@@ -1,111 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Expense Tracker</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <div class="container">
 
-    <div class="header">
-        <h1>My Expense Tracker</h1>
-        <p>Track your monthly spending</p>
+    <h1>🌦 Weather Application</h1>
+    <p class="subtitle">Get Real-Time Weather Information</p>
+
+    <div class="search-box">
+        <input type="text" id="cityInput"
+               placeholder="Enter City Name">
+        <button onclick="getWeather()">
+            Search
+        </button>
     </div>
 
-    <div class="report-card">
-        <h2>Financial Report, June 2026</h2>
-    </div>
+    <div id="weatherCard" class="weather-card">
 
-    <div class="expense-card">
+        <h2 id="cityName">City Name</h2>
 
-        <div class="top-section">
+         <div class="weather-icon">
+            <span id="icon">🌤️</span>
+         </div>
 
-            <div class="balance">
-                <h3>Current Spending</h3>
-                <h1>₹18,750</h1>
+        <h1 id="temperature">--°C</h1>
+
+        <p id="condition">Weather Condition</p>
+
+        <div class="details">
+
+            <div class="detail-box">
+                <h3>Humidity</h3>
+                <p id="humidity">--%</p>
             </div>
 
-            <button class="details-btn">
-                Details
-            </button>
-
-        </div>
-
-        <div class="chips">
-            <div class="chip">Food</div>
-            <div class="chip">Transport</div>
-            <div class="chip">Shopping</div>
-        </div>
-
-        <div class="add-btn">+</div>
-
-        <div class="add-text">
-            Add New Expense
-        </div>
-
-    </div>
-
-    <div class="bottom-section">
-
-        <div class="card">
-
-            <h2>Expense Categories</h2>
-
-            <div class="item">
-                <span>Food</span>
-                <span>₹4,500</span>
-            </div>
-
-            <div class="item">
-                <span>Transport</span>
-                <span>₹2,200</span>
-            </div>
-
-            <div class="item">
-                <span>Shopping</span>
-                <span>₹8,000</span>
-            </div>
-
-            <div class="item">
-                <span>Entertainment</span>
-                <span>₹4,050</span>
-            </div>
-
-        </div>
-
-        <div class="card">
-
-            <h2>Recent Transactions</h2>
-
-            <div class="transaction">
-                <h4>Amazon Purchase</h4>
-                <p>18 June 2026</p>
-                <div class="amount">₹2,500</div>
-            </div>
-
-            <div class="transaction">
-                <h4>Restaurant Dinner</h4>
-                <p>15 June 2026</p>
-                <div class="amount">₹1,200</div>
-            </div>
-
-            <div class="transaction">
-                <h4>Fuel Refill</h4>
-                <p>10 June 2026</p>
-                <div class="amount">₹1,500</div>
+            <div class="detail-box">
+                <h3>Wind Speed</h3>
+                <p id="wind">-- km/h</p>
             </div>
 
         </div>
 
     </div>
+
+    <p id="error" class="error"></p>
 
 </div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
